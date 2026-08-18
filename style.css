@@ -1,0 +1,119 @@
+*{
+    margin: 0;
+    padding: 0%;
+    font-family: 'Poppins', sans-serif;
+}
+
+.container{
+    min-height: 100vh;
+    width: 100%;
+    background-color: #000000;
+    overflow: hidden;
+    position: relative;
+}
+
+header{
+    
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 20px 0px ;
+
+}
+header .var ul li:hover{
+    padding: 5px 10px;
+    border-radius: 20px;
+    background-color: rgba(240, 248, 255, 0.471);
+    transition: 0.5s;
+}
+
+.logo img  {
+    width: 90px;
+    
+    border-radius: 80px;
+    
+}
+
+ul li{
+    cursor: pointer;
+    color: white;
+    padding: 0 10px;
+    display: inline-block;
+    margin: 0px 10px;
+    transition:  0.3s ;
+    
+}
+
+.content{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 80%;
+    margin: auto;
+
+}
+
+.content .text {
+    width: 60%;
+}
+.content .text h1{
+    font-size: 50px;
+    color: white;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+}
+.content .text p{
+    color: wheat;
+    font-size: 18px;
+    margin: 50px 0;
+
+}
+.content .text a{
+    
+    text-decoration: none;
+    color: 2e2e2e;
+    background-color: white;
+    padding: 10px 20px;
+    border-radius: 20px;
+    transition:  0.3s ;
+}
+.content .image {
+    width: 30%;
+    margin: 0;
+    padding: 0;
+    
+}
+
+.content .image img{
+    width: 400px;
+    cursor: pointer;
+}
+
+.icons{
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.icons img{
+    width: 100px;
+    transition:  0.3s ;
+    cursor: pointer;
+}
+
+.icons img:hover{
+        padding: 5px 10px;
+    border-radius: 20px;
+    background-color: rgba(240, 248, 255, 0.471);
+    transition: 0.5s;
+    width: 120px;
+}
+
+.content .text a:hover{
+    background-color: rgba(0, 136, 255, 0.471);
+    color: white;
+    transition: 0.5s;
+}
